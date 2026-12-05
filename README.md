@@ -1,25 +1,46 @@
-# 💫 About Me:
-🔭 I’m currently working on developing a PDE solver and  visualization framework for vibrating drum membranes, focusing on numerical stability and eigenmode analysis<br><br>👯 I’m looking to collaborate on computational physics problems,especially involving PDEs, numerical simulations, and high-performance computing (CUDA/OpenMP)<br><br>🤝 I’m looking for help with optimizing numerical solvers ,GPU acceleration, and improving simulation accuracy vs performance tradeoffs<br><br>🌱 I’m currently learning advanced computational techniques for solving physical systems, including parallel computing, numerical linear algebra, and simulation architecture design<br><br>💬 Ask me about computational methods, numerical PDE solving,simulation design in C/C++, and physics-based modeling<br><br>⚡ Fun fact: I tend to start projects where the math is clean but the implementation becomes a systems-level challenge—and I usually end up optimizing them down to hardware-level considerations
+# Hi 👋, I'm Kevin
 
+### C · C++ · Python · Bash · CUDA · OpenMP · AVX2 SIMD · PyTorch · TensorFlow · NumPy · SciPy · Pandas · Matplotlib · Plotly · Qiskit · CMake · Git · Linux · LaTeX
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kevineatsapple@gmail.com) 
+- 👯 I'm looking to collaborate on **computational physics, numerical PDE solvers and GPU simulations (CUDA/OpenMP)**
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=plastic&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=plastic&logo=nVIDIA&logoColor=green) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=plastic&logo=plotly&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=plastic&logo=latex&logoColor=white)
-# 📊 GitHub Stats:
-[![GitHub Streak](https://streak-stats.demolab.com?user=F123Dash&theme=blueberry&hide_border=true&short_numbers=true&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
+- 💬 Ask me about **statistical mechanics, electromagnetic simulation, numerical PDEs, SIMD and cache-friendly C/C++**
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=F123Dash&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="mailto:kevineatsapple@gmail.com" target="blank"><img align="center" src="https://skillicons.dev/icons?i=gmail" alt="kevineatsapple@gmail.com" height="30" width="40" /></a>
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=tokyonight)
+<h3 align="left">Languages and Tools:</h3>
+<p align="left">
+<a href="https://en.cppreference.com/w/c" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=c" alt="C" width="40" height="40"/></a>
+<a href="https://en.cppreference.com/w/cpp" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="40" height="40"/></a>
+<a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=py" alt="Python" width="40" height="40"/></a>
+<a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=bash" alt="Bash" width="40" height="40"/></a>
+<a href="https://developer.nvidia.com/cuda-toolkit" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/nvidia/76B900" alt="CUDA" width="40" height="40"/></a>
+<a href="https://pytorch.org" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" width="40" height="40"/></a>
+<a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=tensorflow" alt="TensorFlow" width="40" height="40"/></a>
+<a href="https://numpy.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="40" height="40"/></a>
+<a href="https://scipy.org" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/scipy/8CAAE6" alt="SciPy" width="40" height="40"/></a>
+<a href="https://pandas.pydata.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40"/></a>
+<a href="https://matplotlib.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="40" height="40"/></a>
+<a href="https://plotly.com/python/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/plotly/plotly-original.svg" alt="Plotly" width="40" height="40"/></a>
+<a href="https://jupyter.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" width="40" height="40"/></a>
+<a href="https://www.ibm.com/quantum/qiskit" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/qiskit/6929C4" alt="Qiskit" width="40" height="40"/></a>
+<a href="https://cmake.org" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=cmake" alt="CMake" width="40" height="40"/></a>
+<a href="https://git-scm.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=git" alt="Git" width="40" height="40"/></a>
+<a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="40" height="40"/></a>
+<a href="https://archlinux.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/archlinux/archlinux-original.svg" alt="Arch Linux" width="40" height="40"/></a>
+<a href="https://ubuntu.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg" alt="Ubuntu" width="40" height="40"/></a>
+<a href="https://www.latex-project.org" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=latex" alt="LaTeX" width="40" height="40"/></a>
+</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=F123Dash&limit=5&theme=blueberry&combine_all_yearly_contributions=true)
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=F123Dash&show_icons=true&locale=en&layout=compact&theme=transparent" alt="F123Dash top languages" /></p>
 
----
-[![](https://visitcount.itsvg.in/api?id=F123Dash&icon=6&color=9)](https://visitcount.itsvg.in)
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=F123Dash&show_icons=true&locale=en&theme=transparent" alt="F123Dash GitHub stats" /></p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p><img align="center" src="https://streak-stats.demolab.com/?user=F123Dash&theme=transparent" alt="F123Dash contribution streak" /></p>
+
+<p align="center">
+  <img src="koi/koi.gif" width="100%" alt="Kevin's koi, redrawn every night from his GitHub activity by git-koi" />
+</p>
