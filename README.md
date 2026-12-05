@@ -1,6 +1,6 @@
 # Hi 👋, I'm Kevin
 
-### C · C++ · Python · Bash · CUDA · OpenMP · AVX2 SIMD · PyTorch · TensorFlow · NumPy · SciPy · Pandas · Matplotlib · Plotly · Qiskit · CMake · Git · Linux · LaTeX
+### C · C++ · Python · Bash · CUDA · OpenMP  · PyTorch · TensorFlow · NumPy · SciPy · Pandas · Matplotlib · Plotly · Qiskit · CMake · Git · Linux · LaTeX
 
 - 👯 I'm looking to collaborate on **computational physics, numerical PDE solvers and GPU simulations (CUDA/OpenMP)**
 
